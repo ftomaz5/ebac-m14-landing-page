@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Grão Nobre - Cafeteria artesanal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__content">
+            <span class="logo">Grão Nobre</span>
+            <nav>
+                <ul class="menu">
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#cardapio">Cardápio</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero__content">
+            <h1>Café artesanal, torrado na semana</h1>
+            <p>Grãos selecionados de pequenos produtores e preparo feito na hora.</p>
+            <a href="#contato" class="button">Reserve sua mesa</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="section">
+        <div class="container sobre">
+            <img src="https://picsum.photos/seed/cafeteria/600/450" alt="Interior da cafeteria">
+            <div>
+                <h2 class="title">Sobre nós</h2>
+                <p>O Grão Nobre nasceu da vontade de servir um café de verdade, com origem conhecida e torra fresca.</p>
+                <p>Nosso espaço é pensado para quem quer trabalhar, estudar ou só conversar com calma.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section--dark">
+        <div class="container beneficios">
+            <div class="beneficio">
+                <h3>Torra fresca</h3>
+                <p>Torramos em pequenos lotes toda semana.</p>
+            </div>
+            <div class="beneficio">
+                <h3>Origem conhecida</h3>
+                <p>Compramos direto de pequenos produtores.</p>
+            </div>
+            <div class="beneficio">
+                <h3>Wi-Fi e tomadas</h3>
+                <p>Espaço confortável para trabalhar.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="cardapio" class="section">
+        <div class="container">
+            <h2 class="title title--center">Cardápio</h2>
+            <ul class="cardapio">
+                <li class="item">
+                    <img src="https://picsum.photos/seed/espresso/400/300" alt="Espresso">
+                    <h3>Espresso</h3>
+                    <p>Curto, intenso e encorpado.</p>
+                    <span class="preco">R$ 7,00</span>
+                </li>
+                <li class="item">
+                    <img src="https://picsum.photos/seed/cappuccino/400/300" alt="Cappuccino">
+                    <h3>Cappuccino</h3>
+                    <p>Espresso, leite vaporizado e espuma.</p>
+                    <span class="preco">R$ 12,00</span>
+                </li>
+                <li class="item">
+                    <img src="https://picsum.photos/seed/coado/400/300" alt="Café coado">
+                    <h3>Coado na hora</h3>
+                    <p>Método V60 com grão do dia.</p>
+                    <span class="preco">R$ 10,00</span>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="contato" class="section section--light">
+        <div class="container">
+            <h2 class="title title--center">Reserve sua mesa</h2>
+            <form class="form">
+                <input type="text" name="nome" placeholder="Seu nome" required>
+                <input type="tel" name="telefone" placeholder="Seu telefone" required>
+                <input type="date" name="data" required>
+                <button type="submit" class="button">Reservar</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>Café Grão Nobre (empresa fictícia) - Exercício Módulo 14 EBAC | Flávio Tomaz</p>
+    </footer>
+</body>
+</html>
